@@ -4,6 +4,7 @@
   "description": "Dialgem MCP server: lets an AI assistant manage voice agents, calls and phone numbers over the Model Context Protocol.",
   "keywords": ["dialgem", "voice-ai", "mcp", "model-context-protocol"],
   "license": "Apache-2.0",
+  "homepage": "https://dialgem.com",
   "author": "Dialgem",
   "type": "module",
   "bin": { "dialgem-mcp": "./dist/main.js" },
